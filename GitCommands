@@ -1,0 +1,92 @@
+
+-----------------------------------------------------------------
+This File is helpfull to know the basics about git 
+-----------------------------------------------------------------
+
+******************************
+Basic Commands
+******************************
+
+1) yum install git -y : To install the git in linux machie 
+2) git init . : TO initialize empty repo incurrent directory
+----------------TRACKING A FILE -----------------------------------
+3) git add filename : used to track a file 
+4) git add * : used to track all files and folders
+5) git add . : used to track all files in current directory(including hidden files)
+6) git add -f filename : to track files forcefully
+7) git rm --chached filename : used to untrack the file
+-------------------------------------------------------------------
+----------------Config Command-------------------------------------
+8) git config user.name "username" : used to configure username for our git
+9) git config user.email "email" : used to configure user email 
+-------------------------------------------------------------------
+----------------Git Commit ----------------------------------------
+10)git commit -m "message" filename : to commit a file
+11)git commit -m "meassage" . : used to commit all files which are present in the staging area
+------------------------------------------------------------------     
+--------------Git Log Commands------------------------------------
+12)git log : used to see the history of the git 
+13)git log --oneline : used to see only commit ID's and messages in short form
+14)git log -1 : used to see the latest commit
+15)git log -3 : used to see the latest 3 commits
+16)git log --follow --all filename : used to see the no of commits for a single file
+-----------------------------------------------------------------
+-------------Git Show Command------------------------------------
+17)git show commit_id --name-only : used to see all the commit details along with filename
+18)git show commit_id --stat : see the history of a file (Data modification, addtion  & deletion)
+19)git commit --amend -m "message" : used to change the commit message for latest commit
+20)git commit --amend --author "username <email>" : used to change the author of latest commit
+21)git commit --amend -no-edit : used to commit the changes with previous commit
+-----------------------------------------------------------------
+-----------------------Hard & soft-------------------------------
+22)git reset --hard HEAD~1 : used to delete the latest commit along with changes
+23)git reset --hard HEAD~3 : used to delete the latest 3 commits along with changes
+24)git reset --soft HEAD~1 : used to delete only commits but not actions/changes
+25)git reset --soft HEAD~3 : used to delete the latest 3 commits but not actions/changes
+-----------------------------------------------------------------
+----------------------Revert & Restore ---------------------------
+26)git revert commit_id : used to delete a particular commit action and add a new commit for the changes
+27)git restore file name : used to restore the deleted data file 
+------------------------------------------------------------------
+----------------------Git Branch Commands-------------------------- 
+28)git branch : used to see the list of branches
+29)git branch branch-name : to create a branch
+30)git git checkout branch-name : to switch from one branch to another
+31)git checkout -b branch-name: used to create and switch a branch at a time
+git branch -m old-branch new-branch : used to rename a branch
+32)git branch -d branch-name : used to delete a branch
+33)git branch -D branch-name : used to delete a branch forcefully
+34)git merge branch : copy all the commits from one branch to another
+35)git cherry-pick commit_id : copy the single commit form one branch to another
+36)git merge --abort : used to cancel the merge when conflicts arise
+git rebase branch : copy all the commits form on branch to another 
+---------------------------------------------------------------------
+---------------------Git Stash Commands------------------------------
+37)git stash : to delete the changes permanently
+38)git stash save "message" : to save the stash along with the message
+39)git stash apply : to get back the data again
+40)git stash list : to get the list of stashe
+41)git stash clear : to clear all stashes
+42)git stash pop : to delete the first stash
+43)git stash drop : to delete the latest stash
+44)git stash drop@{2}: to delete a particluar stash
+----------------------------------------------------------------------
+
+************************
+GIT HUB COMMANDS
+************************
+1)git clone repo-url : used to get the repo from central to local
+2)git remote add origin repo-url : used to link loacl-repo to central-repo
+3)git remote -v : used to get the linked repo in github
+4)git push origin branch-name : push the code from local to central
+5)git push orgin branch-1 branch-2 : used to push the code to multiple branches
+6)git push origin --all : used to push the code to all the branches at a time
+7)git pull origin branch : used to get the cahnges from central to local
+8)git fetch branch-name : used to fetch the data from central to loacl
+9)git fetch --all : used to fetch the changes from  all branches in github
+10)git merge origin/branch : used to merge the changes from central to local
+11)git push origin --delete branch-name : used to delete the github branch from local
+12)git remote rm origin : used to unlin the git hub repo
+13)git remote rename old-link new-link : used to change the repo
+ 
+
